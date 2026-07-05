@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Music Player</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Bokeh Lights -->
+    <div class="bokeh-container">
+        <div class="bokeh-light bokeh-1"></div>
+        <div class="bokeh-light bokeh-2"></div>
+        <div class="bokeh-light bokeh-3"></div>
+        <div class="bokeh-light bokeh-4"></div>
+        <div class="bokeh-light bokeh-5"></div>
+        <div class="bokeh-light bokeh-6"></div>
+    </div>
+
+    <div class="player-container">
+        <div class="player">
+            <!-- Cover Art Wrapper -->
+            <div class="cover-wrapper">
+                <img id="cover" class="cover-art" src="raja raja kula.jpg" alt="Song Cover">
+            </div>
+
+            <!-- Song Info -->
+            <div class="song-info">
+                <h2 id="title">Song Title</h2>
+                <h4 id="artist">Artist Name</h4>
+            </div>
+
+            <!-- Audio Element -->
+            <audio id="audio"></audio>
+
+            <!-- Visualizer Bars -->
+            <div class="visualizer" id="visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+
+            <!-- Progress Bar / Time -->
+            <div class="progress-container">
+                <div class="time">
+                    <span id="currentTime">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+                <input type="range" id="progress" min="0" value="0">
+            </div>
+
+            <!-- Controls (Shuffle, Prev, Play, Next, Repeat) -->
+            <div class="controls">
+                <button id="shuffle" class="control-btn" title="Shuffle">
+                    <i class="fa-solid fa-shuffle"></i>
+                </button>
+                <button id="prev" class="control-btn" title="Previous">
+                    <i class="fa-solid fa-backward-step"></i>
+                </button>
+                <button id="play" class="control-btn play-btn" title="Play">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+                <button id="next" class="control-btn" title="Next">
+                    <i class="fa-solid fa-forward-step"></i>
+                </button>
+                <button id="loop" class="control-btn" title="Repeat">
+                    <i class="fa-solid fa-repeat"></i>
+                </button>
+            </div>
+
+            <!-- Volume Slider -->
+            <div class="volume-box">
+                <i class="fa-solid fa-volume-low" id="volume-icon"></i>
+                <input type="range" id="volume" min="0" max="1" step="0.05" value="0.8">
+            </div>
+
+            <!-- Dynamic Playlist Section -->
+            <div class="playlist-section">
+                <h3>Up Next</h3>
+                <ul id="playlist"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
